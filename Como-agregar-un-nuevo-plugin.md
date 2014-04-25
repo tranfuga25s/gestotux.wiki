@@ -1,22 +1,20 @@
-#Como generar y compilar nuevos plugins en el programa
+## Introduccion
 
-= Introduccion =
+La idea básica de este programa es poder sumar características al mismo simplemente agregando una librería dinámica que se pueda cargar en tiempo de ejecución cuando cargue el programa y desde ahí, poder trabajar tranquilamente sin preocuparse por las consideraciones generales del programa, como manejo de ventanas, barras de herramientas, menús y actualizaciones.
 
-La idea basica de este programa es poder sumar caracteristicas al mismo simplemente agregardo una libreria dinamica que se pueda cargar en tiempo de ejecucion cuando cargue el programa y desde ahi, poder trabajar tranquilamente sin preocuparse por las consideraciones generales del programa, como manejo de ventanas, barras de herramientas, menus y actualizaciones.
+## Como generar un nuevo plugin
 
-= Como generar un nuevo plugin =
-
-== Estructura ==
+### Estructura
 
 Cada plugin tiene necesariamente una estructura predefinida, puede ser de cualquiera de estos 3 tipos:
-  * *Plugin general:* Es una libreria general que agrega una caracteristica simple al programa, como una barra de acciones, un nuevo menu, o todo un sistema completo de facturacion.
-  * *Plugin de Informacion:* Es una libreria que posee los metodos para poder mejorar la interfaz de usuario con los datos especificos de un cliente, dandole un titlo al programa, un icono a la ventana principal entre otros datos.
-  * *Plugin de base de datos:* -todavia no implementado-
+  * *Plugin general:* Es una librería general que agrega una característica simple al programa, como una barra de acciones, un nuevo menu, o todo un sistema completo de facturación.
+  * *Plugin de Información:* Es una librería que posee los métodos para poder mejorar la interfaz de usuario con los datos específicos de un cliente, dándole un titulo al programa, un icono a la ventana principal entre otros datos.
+  * *Plugin de base de datos:* -todavía no implementado-
 
-== Creacion ==
+### Creación
 
 Para generar un nuevo plugin, hacemos una nueva carpeta dentro de la carpeta de plugins, y generamos el archivo .pro necesario.
-Se recomienda que se establezcan las siguientes variables para que se pueda cargar automaticamente al iniciarse el programa:
+Se recomienda que se establezcan las siguientes variables para que se pueda cargar automáticamente al iniciarse el programa:
 
 {{{
 TEMPLATE = lib
@@ -30,7 +28,7 @@ LIBS += ../../bin/libutiles.a
 
 Definimos a este subproyecto como una libreria tipo plugin y le agregamos dll para que se gener como archivo dll en windows. La adicion de help es para que se pueda usar el sistema interno de ayuda. Agregamos ademas la libreria utiles que contiene las ventanas, visores de resumenes, acciones estandar y el sistema de ayuda.
 
-=== Clase principal ===
+#### Clase principal
 
 Cuando se inicializa el plugin, se carga una clase que tiene como finalidad hacer la inicializacion del plugin antes de usarlo.
 Para eso, implmementamos una de las interfaces elegidas:
