@@ -5,7 +5,7 @@ Aquí encontrará información sobre como integrar sus propios desarrollos dentr
 ## Contenido
 * Estructura del sistema ( proximamente )
 * Base de datos soportadas ( proximamente )
-* [Como generar un plugin](../Como-agregar-un-nuevo-plugin)
+* [Como generar un plugin](../wiki/Como-agregar-un-nuevo-plugin)
 * Como agregar imagenes embebidas ( proximamente )
 
 ### Plugins de Clientes
