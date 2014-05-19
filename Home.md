@@ -9,6 +9,6 @@ Como generar un plugin ( proximamente )
 Como agregar imagenes embebidas ( proximamente )
 
 ### Plugins de Clientes
-TRSis
-HiComp
-BSComputacion
+* TRSis
+* HiComp
+* BSComputacion
