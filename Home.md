@@ -3,5 +3,12 @@
 Aquí encontrará información sobre como integrar sus propios desarrollos dentro del programa.
 
 ## Contenido
-
+Estructura del sistema ( proximamente )
+Base de datos soportadas ( proximamente )
 Como generar un plugin ( proximamente )
+Como agregar imagenes embebidas ( proximamente )
+
+### Plugins de Clientes
+TRSis
+HiComp
+BSComputacion
