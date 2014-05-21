@@ -6,7 +6,7 @@ Aquí encontrará información sobre como integrar sus propios desarrollos dentr
 * Estructura del sistema ( proximamente )
 * Base de datos soportadas ( proximamente )
 * [Como generar un plugin](../wiki/Como-agregar-un-nuevo-plugin)
-* Como agregar imagenes embebidas ( proximamente )
+* [Como agregar imagenes embebidas](../wiki/Como-agregar-imagenes-embebidas)
 
 ### Plugins de Clientes
 * TRSis
