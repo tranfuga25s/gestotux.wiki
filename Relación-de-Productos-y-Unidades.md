@@ -20,4 +20,5 @@ Cada unidad puede ser convertida en otras unidades dentro de la misma rama del �
 * _abreviacion_: Texto abreviado que se mostrará al usuario.
 * _id_padre_: Identificador del padre.
 
-
+## Relación con productos
+Cada producto podrá tener una o varias relaciones con las unidades, por lo tanto, podrá venderse en varias formas de unidad. Cada producto podrá definir cuales unidades son las que tendrá asociadas.
