@@ -1,0 +1,23 @@
+En este documento se describe como se implementa la relación entre productos y unidades de medidas.
+
+## Unidades de Medida
+Ejemplos:
+* Kilo, gramos, tonelada
+* Unidad, Caja de X unidades...
+* Paquete individual, caja de 15, etc...
+* Otro definidos por el usuario
+
+### Relaciones internas
+Cada unidad tiene una relación con las del mismo tipo de manera horizontal. Esta relación va a estar determinada como tener el mismo padre dentro del árbol de unidades.
+
+Cada unidad puede ser convertida en otras unidades dentro de la misma rama del árbol mediante un factor de conversión respecto al padre.
+
+### Campos definidos.
+* _id_unidad_: Identificador de la unidad.
+* _nombre_: Nombre largo de la unidad
+* _descripcion_: Descripción de la unidad para mejor entendimiento.
+* _factor_: Factor de conversión respecto al padre. Si es un padre deberá ser 1.00.
+* _abreviacion_: Texto abreviado que se mostrará al usuario.
+* _id_padre_: Identificador del padre.
+
+
