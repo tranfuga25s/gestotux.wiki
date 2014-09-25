@@ -16,11 +16,11 @@ Ver la cantidad con la propiedad ComprobanteEstaticos::Copias
 
 Ejemplo:
 `
-<gestotux:reporte xmlns:gestotux="http://gestotux.com.ar/gestotux" title="Titulo del reporte">
+\<gestotux:reporte xmlns:gestotux="http://gestotux.com.ar/gestotux" title="Titulo del reporte">
 
- <gestotux:cantidad-copias value="1"/>
+ \<gestotux:cantidad-copias value="1"/>
 
- <gestotux:version value="1"/>
+ \<gestotux:version value="1"/>
 
-</gestotux:reporte>
+\</gestotux:reporte>
 `
