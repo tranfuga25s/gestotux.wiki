@@ -12,3 +12,7 @@ Aquí encontrará información sobre como integrar sus propios desarrollos dentr
 * TRSis
 * HiComp
 * BSComputacion
+
+### Requerimientos e Ideas de Implementación
+* [Sistema para peluquería canina.](../wiki/peluqueria_canina)
+* [Sistema para taller de reparación informática.](../wiki/taller_informatica)
