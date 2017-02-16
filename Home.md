@@ -16,3 +16,4 @@ Aquí encontrará información sobre como integrar sus propios desarrollos dentr
 ### Requerimientos e Ideas de Implementación
 * [Sistema para peluquería canina.](../wiki/peluqueria_canina)
 * [Sistema para taller de reparación informática.](../wiki/taller_informatica)
+* [Gestión de sucursales](../wiki/Gestión-de-sucursales)
