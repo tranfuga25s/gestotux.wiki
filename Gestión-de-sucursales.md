@@ -16,3 +16,5 @@ Cuando se agrega una nueva sucursal los siguientes datos van a estar relacionado
 * Emisión de garantías
 * Emisión de cualquier comprobante (se deja registro).
 * Gastos
+
+Cada sucursal puede tener diferentes empleados asociados o usuarios autorizados (relacionados con usuarios MySQL).
