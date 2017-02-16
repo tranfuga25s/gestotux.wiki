@@ -13,3 +13,6 @@ Cuando se agrega una nueva sucursal los siguientes datos van a estar relacionado
 * Cajas
 * Stock de productos
 * Cobro de servicios
+* Emisión de garantías
+* Emisión de cualquier comprobante (se deja registro).
+* Gastos
