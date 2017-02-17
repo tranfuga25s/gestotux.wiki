@@ -1,4 +1,5 @@
 # Bienvenido a la wiki de Gestotux.
+![Logotipo Gestotux](http://www.gestotux.com.ar/img/cabecera.png)
 
 Aquí encontrará información sobre como integrar sus propios desarrollos dentro del programa.
 
