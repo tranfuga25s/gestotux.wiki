@@ -28,4 +28,11 @@ Cuando se emita una nueva garantía se registrará en que sucursal fue realizada
 Cuando se realice la emisión de cualquier comprobante de el sistema, se dejará un registro de la operación relacionando cada comprobante con el empleado que estuvo a cargo de la emisión del mismo.
 ## Gastos
 Se podrá categorizar los gastos según la sucursal en la cual se dió  de alta el mismo.
-Cada sucursal puede tener diferentes empleados asociados o usuarios autorizados (relacionados con usuarios MySQL).
+
+# Modificaciones de Usuarios
+El sistema tendrá disponible la posibilidad de ingresar diferentes usuarios en el sistema.
+En el caso de que se esté utilizando una base de datos integrada (SQLite), el usuario podrá seleccionarse al iniciar el sistema, con posibilidad de dejar asociado directamente una persona en x computadora automáticamente para evitar la selección de usuario al iniciar el programa.
+En el caso de que se esté utilizando una base de datos distribuida (MySQL), el usuario corresponderá con el usuario MySQL correspondiente en el servidor. Se deberá de usar este usuario para inicar sesión con la base de datos y poder utilizar el programa.
+Cada usuario podrá elegir como predeterminada cual es la sucursal a la cual está asociado para evitar seleccionar la sucursal al iniciar el programa.
+
+
